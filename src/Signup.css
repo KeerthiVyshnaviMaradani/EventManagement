@@ -122,6 +122,7 @@ body {
   color: white;
 }
 
+/* CREATE ACCOUNT BUTTON */
 .signup-btn {
   width: 100%;
   background: orange;
@@ -137,14 +138,21 @@ body {
   background: darkorange;
 }
 
+/* LOGIN TEXT */
 .login-text {
   margin-top: 18px;
   font-size: 14px;
 }
 
-.login-text span {
+/* LOGIN LINK (REPLACED SPAN) */
+.login-link {
   color: orange;
   cursor: pointer;
+  text-decoration: none;
+}
+
+.login-link:hover {
+  text-decoration: underline;
 }
 
 /* ROLE BUTTONS */

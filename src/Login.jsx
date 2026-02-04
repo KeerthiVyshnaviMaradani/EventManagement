@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import "./Login.css";
 import Footer from "./Footer";
 
@@ -7,31 +8,17 @@ const Login = () => {
     <div className="login-container">
       {/* NAVBAR */}
       <nav className="navbar">
-        <div className="logo-area">
-          <div className="logo">📅</div>
-        </div>
+        <div className="logo">📅</div>
 
         <div className="nav-links">
-          <a
-            onClick={() => {
-              window.location.href = "/home";
-            }}
-          >
-            Home
-          </a>
-          <a
-            onClick={() => {
-              window.location.href = "/contact";
-            }}
-          >
-            CONTACT US
-          </a>
+          <Link to="/home">Home</Link>
+          <Link to="/contact">CONTACT US</Link>
         </div>
       </nav>
 
-      {/* MAIN CONTENT */}
+      {/* CONTENT */}
       <div className="content">
-        {/* LEFT SIDE */}
+        {/* LEFT */}
         <div className="left-section">
           <h1>VEVENTZ</h1>
           <p className="tagline">"Simplify" your Events</p>
@@ -40,47 +27,32 @@ const Login = () => {
             Explore the magic of our application 'VEVENTZ'. A go-to solution for
             managing amazing events effortlessly. From easy sign-ups to
             registering and managing event schedules, our user-friendly platform
-            has everything you need for a flawless experience. With powerful
-            features, trust our system to handle the details, and let's bring
-            your event vision to life!!!
+            has everything you need for a flawless experience.
           </p>
         </div>
 
-        {/* RIGHT SIDE LOGIN CARD */}
+        {/* RIGHT CARD */}
         <div className="login-card">
-          <h2
-            style={{
-              marginBottom: "20px",
-              color: "yellow",
-            }}
-          >
-            Login Here
-          </h2>
-          <input type="text" placeholder="Enter Username Here" />
+          <h2 style={{ marginBottom: "20px", color: "yellow" }}>Login Here</h2>
 
+          <input type="text" placeholder="Enter Username Here" />
           <input type="password" placeholder="Enter Password Here" />
 
-          <button
-            className="login-btn"
-            onClick={() => {
-              window.location.href = "/home";
-            }}
-          >
+          {/* LOGIN */}
+          <Link to="/home" className="login-btn">
             Login
-          </button>
+          </Link>
 
+          {/* SIGNUP */}
           <p className="signup-text">
             Don't have an account?{" "}
-            <span
-              onClick={() => {
-                window.location.href = "/signup";
-              }}
-            >
+            <Link to="/signup" className="signup-link">
               Sign up here
-            </span>
+            </Link>
           </p>
         </div>
       </div>
+
       <Footer />
     </div>
   );

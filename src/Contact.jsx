@@ -24,10 +24,7 @@ const Contact = () => {
         {/* LEFT INFO */}
         <div className="contact-info">
           <h1>Contact Us</h1>
-          <p>
-            Have questions or need help? We're here for you. Reach out and our
-            team will get back to you soon.
-          </p>
+          <p>Have questions or need help? We're here for you.</p>
 
           <div className="info-item">📧 support@veventz.com</div>
           <div className="info-item">📞 +91 1234567890</div>
