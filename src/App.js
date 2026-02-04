@@ -1,24 +1,55 @@
-import logo from './logo.svg';
-import './App.css';
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+
+import Login from "./Login";
+import Signup from "./Signup";
+import Contact from "./Contact";
+import Home from "./Home";
+import MyBookings from "./MyBookings";
+import BookEvent from "./BookEvent";
+import EventManagerLogin from "./EventManagerLogin";
+import UserProfile from "./UserProfile";
+import EventManagerDashboard from "./EventManagerDashboard";
+import Abasic from "./Abasic";
+import Bbasic from "./Bbasic";
+import EventManagerBookings from "./EventManagerBookings";
+import CompletedEventDetails from "./CompletedEventDetails";
+
+
+
+
+
+
+
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <BrowserRouter>
+      <Routes>
+        {/* Default Page */}
+        <Route path="/" element={<Home />} />
+
+        {/* Login Page */}
+        <Route path="/login" element={<Login />} />
+
+        {/* Signup Page */}
+        <Route path="/signup" element={<Signup />} />
+
+        <Route path="/contact" element={<Contact />} />
+        <Route path="/home" element={<Home />} />
+        <Route path="/mybookings" element={<MyBookings />} />
+        <Route path="/bookevent" element={<BookEvent />} />
+        <Route path="/eventmanagerlogin" element={<EventManagerLogin />} />
+        <Route path="/eventmanagerdashboard" element={<EventManagerDashboard />} />
+        <Route path="/userprofile" element={<UserProfile />} />
+        <Route path="/abasic" element={<Abasic />} />
+        <Route path="/bbasic" element={<Bbasic />} />
+        <Route path="/eventmanagerbookings" element={<EventManagerBookings />} />
+        <Route path="/completedeventdetails" element={<CompletedEventDetails />} />
+
+
+
+      </Routes>
+    </BrowserRouter>
   );
 }
 
